@@ -14,14 +14,16 @@
 
 ## 安装
 
+```
 ya pkg add dycalor/im-select
 ```
 
-### OR：
+OR：
 
 ```sh
 git clone https://github.com/dycalor/im-select.yazi.git ~/.config/yazi/plugins/im-select.yazi
 ```
+
 `~/.config/yazi/init.lua` 里：
 
 ```lua
